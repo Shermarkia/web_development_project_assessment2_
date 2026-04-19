@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Milky Way illustration</title>
+  <desc id="desc">A spiral galaxy with glowing arms and a bright centre on a dark background.</desc>
+  <rect width="800" height="600" fill="#050b16"/>
+  <circle cx="400" cy="300" r="55" fill="#ffe29a" opacity="0.95"/>
+  <g fill="none" stroke="#9ad1ff" stroke-width="16" opacity="0.65">
+    <path d="M170 280c60-110 200-160 330-90 80 45 120 130 105 210-20 110-140 180-265 165-115-15-210-90-240-185"/>
+    <path d="M160 330c45 120 180 195 320 165 110-24 190-105 200-205 8-90-43-175-135-225-125-68-280-32-365 85"/>
+  </g>
+  <g fill="#ffffff" opacity="0.8">
+    <circle cx="120" cy="120" r="3"/><circle cx="700" cy="100" r="2"/><circle cx="690" cy="470" r="3"/>
+    <circle cx="90" cy="470" r="2"/><circle cx="620" cy="260" r="2"/><circle cx="250" cy="180" r="2"/>
+    <circle cx="530" cy="400" r="2"/><circle cx="350" cy="500" r="3"/><circle cx="420" cy="150" r="2"/>
+  </g>
+</svg>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Big Planetarium | Visit & Learn</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">Big Planetarium</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Toggle navigation</span>
+        ☰
+      </button>
+      <nav aria-label="Primary navigation" id="primary-nav">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="planets.html">Planet Guide</a></li>
+          <li><a aria-current="page" href="visit.html">Visit & Learn</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="section">
+    <div class="container">
+      <p class="eyebrow">Plan your experience</p>
+      <h1>Visit and accessibility information</h1>
+      <div class="card-grid">
+        <article class="card">
+          <h2>Accessibility features</h2>
+          <ul class="feature-list">
+            <li>Consistent navigation on every page</li>
+            <li>Visible keyboard focus styles</li>
+            <li>Readable text sizing and spacing</li>
+            <li>High colour contrast</li>
+            <li>Clear labels and descriptive links</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2>School visits</h2>
+          <p>
+            We support learners with different needs by offering simple explanations, visual resources, and structured content.
+            Teachers can use the site before a trip so students arrive with some background knowledge.
+          </p>
+        </article>
+
+        <article class="card">
+          <h2>Need a simpler reading mode?</h2>
+          <p>Use the toggle below to increase text size and line spacing across the page.</p>
+          <button id="reading-mode-toggle" class="button" type="button" aria-pressed="false">
+            Turn on easier reading mode
+          </button>
+        </article>
+      </div>
+
+      <section class="section-inner">
+        <h2>Contact us</h2>
+        <form class="card contact-form">
+          <div>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" />
+          </div>
+          <div>
+            <label for="message">Question</label>
+            <textarea id="message" name="message" rows="5"></textarea>
+          </div>
+          <button class="button" type="submit">Send enquiry</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p><strong>Big Planetarium</strong> — helping more people feel that science is for them.</p>
+      <p><a href="planets.html">Explore the planet guide</a></p>
+    </div>
+  </footer>
+</body>
+</html>

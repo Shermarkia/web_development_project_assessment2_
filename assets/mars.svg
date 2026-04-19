@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" role="img" aria-labelledby="title desc">
+  <title id="title">Mars illustration</title>
+  <desc id="desc">A circular red-orange planet with darker patches against a starry black background.</desc>
+  <rect width="500" height="500" fill="#050b16"/>
+  <circle cx="250" cy="250" r="170" fill="#c85a33"/>
+  <path d="M140 210c30-35 70-55 120-45 35 7 65 0 95-15 18 35 15 82-12 118-23 30-52 50-102 53-58 4-102-18-131-52 10-22 16-42 30-59z" fill="#9d3f24" opacity="0.7"/>
+  <path d="M190 130c40-12 86-10 127 14" stroke="#f4b38e" stroke-width="10" stroke-linecap="round" opacity="0.4"/>
+  <g fill="#fff" opacity="0.7">
+    <circle cx="60" cy="80" r="2"/><circle cx="440" cy="70" r="2"/><circle cx="410" cy="410" r="3"/>
+    <circle cx="95" cy="390" r="2"/><circle cx="250" cy="40" r="2"/>
+  </g>
+</svg>

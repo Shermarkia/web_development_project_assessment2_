@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Big Planetarium | Planet Guide</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">Big Planetarium</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Toggle navigation</span>
+        ☰
+      </button>
+      <nav aria-label="Primary navigation" id="primary-nav">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a aria-current="page" href="planets.html">Planet Guide</a></li>
+          <li><a href="visit.html">Visit & Learn</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="section">
+    <div class="container">
+      <p class="eyebrow">Planet spotlight</p>
+      <h1>Mars: the red planet</h1>
+      <div class="planet-layout">
+        <figure class="card">
+          <img src="assets/mars.svg" alt="Illustration of Mars with dark surface markings and soft shading" />
+          <figcaption>Mars is often called the red planet because of its dusty, iron-rich surface.</figcaption>
+        </figure>
+
+        <article class="card">
+          <h2>Why people find Mars fascinating</h2>
+          <p>
+            Mars is one of the most talked-about planets because it is rocky, has seasons, and shows signs that liquid
+            water may once have existed there. Scientists study it to learn more about whether life could ever have developed beyond Earth.
+          </p>
+          <dl class="fact-list">
+            <div>
+              <dt>Type</dt>
+              <dd>Rocky planet</dd>
+            </div>
+            <div>
+              <dt>Colour</dt>
+              <dd>Red-orange</dd>
+            </div>
+            <div>
+              <dt>Known for</dt>
+              <dd>Dust storms, giant volcanoes, and exploration rovers</dd>
+            </div>
+          </dl>
+        </article>
+      </div>
+
+      <section class="section-inner">
+        <h2>Compare your planet facts</h2>
+        <p>
+          Use the buttons below to switch between short facts. This interaction is designed to work with mouse, keyboard,
+          and screen readers.
+        </p>
+
+        <div class="tabs" role="tablist" aria-label="Mars fact tabs">
+          <button class="tab-button" role="tab" id="tab-1" aria-selected="true" aria-controls="panel-1">Surface</button>
+          <button class="tab-button" role="tab" id="tab-2" aria-selected="false" aria-controls="panel-2" tabindex="-1">Weather</button>
+          <button class="tab-button" role="tab" id="tab-3" aria-selected="false" aria-controls="panel-3" tabindex="-1">Missions</button>
+        </div>
+
+        <section class="tab-panel card" role="tabpanel" id="panel-1" aria-labelledby="tab-1">
+          Mars has a dry, dusty surface with rocks, craters, and giant volcanoes. Olympus Mons is the tallest volcano in the Solar System.
+        </section>
+        <section class="tab-panel card" role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden>
+          Mars can be extremely cold. It also experiences dust storms that can spread across huge parts of the planet.
+        </section>
+        <section class="tab-panel card" role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden>
+          Robotic missions, including rovers, have explored Mars to study its surface, atmosphere, and past conditions.
+        </section>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p><strong>Big Planetarium</strong> — accessible science for curious minds.</p>
+      <p><a href="index.html">Back to homepage</a></p>
+    </div>
+  </footer>
+</body>
+</html>

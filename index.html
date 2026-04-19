@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Big Planetarium | Explore the Milky Way</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">Big Planetarium</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Toggle navigation</span>
+        ☰
+      </button>
+      <nav aria-label="Primary navigation" id="primary-nav">
+        <ul class="nav-list">
+          <li><a aria-current="page" href="index.html">Home</a></li>
+          <li><a href="planets.html">Planet Guide</a></li>
+          <li><a href="visit.html">Visit & Learn</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Space for everyone</p>
+          <h1>Explore the Milky Way in a way that feels clear, exciting, and accessible.</h1>
+          <p class="lead">
+            Big Planetarium is a Bristol-based learning space where visitors of all ages can discover planets,
+            stars, and the wider galaxy through simple explanations, rich visuals, and interactive content.
+          </p>
+          <div class="button-row">
+            <a class="button" href="planets.html">Start exploring</a>
+            <a class="button button-secondary" href="visit.html">Plan a visit</a>
+          </div>
+        </div>
+        <figure class="hero-media card">
+          <img src="assets/milky-way.svg" alt="Illustrated spiral galaxy with glowing stars and labelled Milky Way centre" />
+          <figcaption>A simple visual overview of our home galaxy.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>What is the Milky Way?</h2>
+        <div class="two-col">
+          <p>
+            The Milky Way is the galaxy that contains our Solar System. It is a huge collection of stars,
+            planets, dust, gas, and other objects all held together by gravity. Earth is just one tiny part of it.
+          </p>
+          <p>
+            This prototype breaks big ideas into shorter sections, uses strong contrast, readable text, and clear
+            navigation so more people can enjoy learning about space without feeling overwhelmed.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt-bg">
+      <div class="container">
+        <h2>Quick facts</h2>
+        <div class="card-grid">
+          <article class="card">
+            <h3>Billions of stars</h3>
+            <p>The Milky Way contains an enormous number of stars, including our Sun.</p>
+          </article>
+          <article class="card">
+            <h3>Spiral shape</h3>
+            <p>It is often described as a barred spiral galaxy with sweeping arms.</p>
+          </article>
+          <article class="card">
+            <h3>Our cosmic address</h3>
+            <p>Earth orbits the Sun, and the Sun travels through the Milky Way.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container two-col feature-block">
+        <div>
+          <h2>Learn in different ways</h2>
+          <ul class="feature-list">
+            <li>Readable page structure with headings in logical order</li>
+            <li>Keyboard-friendly menus and controls</li>
+            <li>Alternative text for meaningful images</li>
+            <li>Captions and transcripts for media</li>
+            <li>Plain-language explanations for complex topics</li>
+          </ul>
+        </div>
+        <div class="card media-card">
+          <h3>Featured video</h3>
+          <div class="video-wrap">
+            <iframe
+              src="https://www.youtube.com/embed/libKVRa01L8"
+              title="Introductory video about the Solar System"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen></iframe>
+          </div>
+          <p class="media-note">
+            Video includes a clear title. In a final version, a full transcript and closed captions would be included alongside it.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p><strong>Big Planetarium</strong> — making space learning welcoming for everyone.</p>
+      <p><a href="visit.html">Accessibility and visit information</a></p>
+    </div>
+  </footer>
+</body>
+</html>
